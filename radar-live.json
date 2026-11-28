@@ -1,93 +1,93 @@
 {
-  "updated": "2026-11-28T12:16:15.343415+00:00",
+  "updated": "2026-11-28T20:16:00.983420+00:00",
   "rows": [
     {
       "symbol": "BTCUSDT",
       "short": {
-        "price": 59300.99,
-        "ema20": 59449.8220830769,
-        "ema50": 59720.79328410351,
-        "rsi": 36.06,
-        "volume_ratio": 0.6,
-        "atr": 142.77142857142877,
-        "time": 1795868099999
+        "price": 59326.4,
+        "ema20": 59389.80649667027,
+        "ema50": 59450.12799396987,
+        "rsi": 44.42,
+        "volume_ratio": 0.28,
+        "atr": 119.92571428571318,
+        "time": 1795896899999
       },
       "long": {
-        "price": 59238.3,
-        "ema20": 59878.28421878587,
-        "ema50": 60233.49699729801,
-        "rsi": 32.0,
-        "volume_ratio": 0.43,
-        "atr": 302.5228571428576,
-        "time": 1795867199999
+        "price": 59342.67,
+        "ema20": 59606.97643599735,
+        "ema50": 59982.17697058878,
+        "rsi": 40.06,
+        "volume_ratio": 0.55,
+        "atr": 334.75999999999993,
+        "time": 1795895999999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 59015.447143,
-      "hypothetical_target": 59872.075714
+      "hypothetical_stop": 59086.548571,
+      "hypothetical_target": 59806.102857
     },
     {
       "symbol": "ETHUSDT",
       "short": {
-        "price": 1650.87,
-        "ema20": 1651.6466689938268,
-        "ema50": 1658.9872990410936,
-        "rsi": 45.11,
-        "volume_ratio": 1.13,
-        "atr": 4.822142857142824,
-        "time": 1795868099999
+        "price": 1646.87,
+        "ema20": 1647.5229719905049,
+        "ema50": 1650.0798708368907,
+        "rsi": 47.5,
+        "volume_ratio": 0.73,
+        "atr": 3.8678571428571495,
+        "time": 1795896899999
       },
       "long": {
-        "price": 1648.54,
-        "ema20": 1664.8714523871336,
-        "ema50": 1680.088034076429,
-        "rsi": 32.89,
-        "volume_ratio": 0.77,
-        "atr": 9.487857142857122,
-        "time": 1795867199999
+        "price": 1647.01,
+        "ema20": 1655.5100992593955,
+        "ema50": 1670.6503719058041,
+        "rsi": 38.83,
+        "volume_ratio": 0.57,
+        "atr": 10.61928571428572,
+        "time": 1795895999999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 1641.225714,
-      "hypothetical_target": 1670.158571
+      "hypothetical_stop": 1639.134286,
+      "hypothetical_target": 1662.341429
     },
     {
       "symbol": "SOLUSDT",
       "short": {
-        "price": 70.99,
-        "ema20": 71.02288347401175,
-        "ema50": 71.34263518792275,
-        "rsi": 44.76,
-        "volume_ratio": 0.97,
-        "atr": 0.21785714285714164,
-        "time": 1795868099999
+        "price": 70.49,
+        "ema20": 70.52584515359126,
+        "ema50": 70.7403852256769,
+        "rsi": 46.75,
+        "volume_ratio": 0.38,
+        "atr": 0.19714285714285854,
+        "time": 1795896899999
       },
       "long": {
-        "price": 70.95,
-        "ema20": 71.51141621591509,
-        "ema50": 71.59658636440751,
-        "rsi": 40.34,
-        "volume_ratio": 0.34,
-        "atr": 0.4842857142857134,
-        "time": 1795867199999
+        "price": 70.55,
+        "ema20": 70.98467147512712,
+        "ema50": 71.27856214586679,
+        "rsi": 40.9,
+        "volume_ratio": 0.53,
+        "atr": 0.49642857142857266,
+        "time": 1795895999999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 70.554286,
-      "hypothetical_target": 71.861429
+      "hypothetical_stop": 70.095714,
+      "hypothetical_target": 71.278571
     }
   ],
   "headlines": [
-    "Trump-linked crypto token WLFI plunges 50% to record lows",
-    "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-    "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-    "Bitcoin on course to end seven-week losing streak while trailing stock rebound ",
-    "Live updates: Bitcoin's Thanksgiving gains prove fleeting"
+    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+    "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+    "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+    "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+    "Trump-linked crypto token WLFI plunges 50% to record lows"
   ],
   "ai": null,
   "paper_positions": {},
   "paper_events": [],
   "last_seen": {
-    "BTCUSDT": 1795868099999,
-    "ETHUSDT": 1795868099999,
-    "SOLUSDT": 1795868099999
+    "BTCUSDT": 1795896899999,
+    "ETHUSDT": 1795896899999,
+    "SOLUSDT": 1795896899999
   },
   "history": [
     {
@@ -114,7 +114,7 @@
     "closed": 1,
     "wins": 0
   },
-  "last_daily": "2026-11-27",
+  "last_daily": "2026-11-28",
   "ai_calls": 2,
   "ai_usage": {
     "input_tokens": 755,
