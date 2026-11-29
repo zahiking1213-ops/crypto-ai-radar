@@ -1,93 +1,93 @@
 {
-  "updated": "2026-11-29T09:20:42.746627+00:00",
+  "updated": "2026-11-29T17:59:35.092935+00:00",
   "rows": [
     {
       "symbol": "BTCUSDT",
       "short": {
-        "price": 58775.23,
-        "ema20": 59214.68650095499,
-        "ema50": 59309.501559374316,
-        "rsi": 26.39,
-        "volume_ratio": 1.02,
-        "atr": 187.0735714285724,
-        "time": 1795943699999
+        "price": 59944.32,
+        "ema20": 59773.691455729415,
+        "ema50": 59497.00658443251,
+        "rsi": 58.79,
+        "volume_ratio": 0.2,
+        "atr": 191.0135714285721,
+        "time": 1795974299999
       },
       "long": {
-        "price": 58728.64,
-        "ema20": 59375.6481069819,
-        "ema50": 59683.69075364107,
-        "rsi": 31.5,
-        "volume_ratio": 5.34,
-        "atr": 246.50857142857163,
-        "time": 1795942799999
+        "price": 60114.94,
+        "ema20": 59440.70582126849,
+        "ema50": 59602.257919669755,
+        "rsi": 62.69,
+        "volume_ratio": 0.63,
+        "atr": 460.37285714285827,
+        "time": 1795971599999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 58401.082857,
-      "hypothetical_target": 59523.524286
+      "hypothetical_stop": 59562.292857,
+      "hypothetical_target": 60708.374286
     },
     {
       "symbol": "ETHUSDT",
       "short": {
-        "price": 1626.7,
-        "ema20": 1641.3235320484828,
-        "ema50": 1644.3393642518758,
-        "rsi": 27.69,
-        "volume_ratio": 1.11,
-        "atr": 6.5821428571428475,
-        "time": 1795943699999
+        "price": 1655.16,
+        "ema20": 1654.3566730506686,
+        "ema50": 1647.5922848698867,
+        "rsi": 53.5,
+        "volume_ratio": 0.27,
+        "atr": 5.880000000000011,
+        "time": 1795974299999
       },
       "long": {
-        "price": 1626.02,
-        "ema20": 1647.053956419078,
-        "ema50": 1659.4028612301897,
-        "rsi": 30.41,
-        "volume_ratio": 5.05,
-        "atr": 9.051428571428605,
-        "time": 1795942799999
+        "price": 1664.92,
+        "ema20": 1647.084709009826,
+        "ema50": 1655.1592499134447,
+        "rsi": 60.23,
+        "volume_ratio": 0.8,
+        "atr": 15.496428571428558,
+        "time": 1795971599999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 1613.535714,
-      "hypothetical_target": 1653.028571
+      "hypothetical_stop": 1643.4,
+      "hypothetical_target": 1678.68
     },
     {
       "symbol": "SOLUSDT",
       "short": {
-        "price": 69.93,
-        "ema20": 70.45005264983098,
-        "ema50": 70.52210398575073,
-        "rsi": 35.93,
-        "volume_ratio": 0.78,
-        "atr": 0.3621428571428587,
-        "time": 1795943699999
+        "price": 71.91,
+        "ema20": 71.69105349552048,
+        "ema50": 71.14672082316795,
+        "rsi": 59.14,
+        "volume_ratio": 0.42,
+        "atr": 0.27714285714285986,
+        "time": 1795974299999
       },
       "long": {
-        "price": 69.79,
-        "ema20": 70.60712263983119,
-        "ema50": 70.9102036812627,
-        "rsi": 35.62,
-        "volume_ratio": 5.16,
-        "atr": 0.4750000000000004,
-        "time": 1795942799999
+        "price": 72.2,
+        "ema20": 70.94899951295027,
+        "ema50": 70.94602778099092,
+        "rsi": 65.99,
+        "volume_ratio": 0.75,
+        "atr": 0.7199999999999999,
+        "time": 1795971599999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 69.205714,
-      "hypothetical_target": 71.378571
+      "hypothetical_stop": 71.355714,
+      "hypothetical_target": 73.018571
     }
   ],
   "headlines": [
+    "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
     "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
     "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
     "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-    "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-    "Trump-linked crypto token WLFI plunges 50% to record lows"
+    "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value"
   ],
   "ai": null,
   "paper_positions": {},
   "paper_events": [],
   "last_seen": {
-    "BTCUSDT": 1795943699999,
-    "ETHUSDT": 1795943699999,
-    "SOLUSDT": 1795943699999
+    "BTCUSDT": 1795974299999,
+    "ETHUSDT": 1795974299999,
+    "SOLUSDT": 1795974299999
   },
   "history": [
     {
