@@ -1,93 +1,93 @@
 {
-  "updated": "2026-11-30T07:54:51.596011+00:00",
+  "updated": "2026-11-30T21:12:45.727921+00:00",
   "rows": [
     {
       "symbol": "BTCUSDT",
       "short": {
-        "price": 59644.62,
-        "ema20": 60082.62118989622,
-        "ema50": 60028.08525686159,
-        "rsi": 33.29,
-        "volume_ratio": 2.6,
-        "atr": 172.91214285714366,
-        "time": 1796024699999
+        "price": 58315.52,
+        "ema20": 58478.098587619505,
+        "ema50": 58934.45378473896,
+        "rsi": 41.79,
+        "volume_ratio": 0.62,
+        "atr": 216.884285714285,
+        "time": 1796072399999
       },
       "long": {
-        "price": 60078.31,
-        "ema20": 59966.94928327037,
-        "ema50": 59822.68338580275,
-        "rsi": 53.03,
-        "volume_ratio": 0.35,
-        "atr": 598.5792857142868,
-        "time": 1796021999999
+        "price": 58315.52,
+        "ema20": 59147.055703113445,
+        "ema50": 59492.284788109435,
+        "rsi": 34.89,
+        "volume_ratio": 1.38,
+        "atr": 576.6185714285717,
+        "time": 1796072399999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 59298.795714,
-      "hypothetical_target": 60336.268571
+      "hypothetical_stop": 57881.751429,
+      "hypothetical_target": 59183.057143
     },
     {
       "symbol": "ETHUSDT",
       "short": {
-        "price": 1664.02,
-        "ema20": 1670.3998997359588,
-        "ema50": 1664.5216171850996,
-        "rsi": 43.84,
-        "volume_ratio": 1.14,
-        "atr": 6.165714285714281,
-        "time": 1796024699999
+        "price": 1630.52,
+        "ema20": 1632.469389191682,
+        "ema50": 1641.7590974717407,
+        "rsi": 45.14,
+        "volume_ratio": 0.63,
+        "atr": 6.656428571428543,
+        "time": 1796072399999
       },
       "long": {
-        "price": 1673.45,
-        "ema20": 1661.468432828188,
-        "ema50": 1658.9994219535058,
-        "rsi": 57.55,
-        "volume_ratio": 0.49,
-        "atr": 18.725714285714275,
-        "time": 1796021999999
+        "price": 1630.52,
+        "ema20": 1645.5853252605177,
+        "ema50": 1652.962926595664,
+        "rsi": 41.58,
+        "volume_ratio": 1.09,
+        "atr": 17.81642857142859,
+        "time": 1796072399999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 1651.688571,
-      "hypothetical_target": 1688.682857
+      "hypothetical_stop": 1617.207143,
+      "hypothetical_target": 1657.145714
     },
     {
       "symbol": "SOLUSDT",
       "short": {
-        "price": 71.69,
-        "ema20": 71.84465046431332,
-        "ema50": 71.64733450562726,
-        "rsi": 47.12,
-        "volume_ratio": 1.24,
-        "atr": 0.24642857142857164,
-        "time": 1796024699999
+        "price": 70.72,
+        "ema20": 70.6551651482683,
+        "ema50": 70.93643914982084,
+        "rsi": 49.85,
+        "volume_ratio": 1.14,
+        "atr": 0.29571428571428776,
+        "time": 1796072399999
       },
       "long": {
-        "price": 72.05,
-        "ema20": 71.53575771763396,
-        "ema50": 71.25944863595117,
-        "rsi": 57.36,
-        "volume_ratio": 0.39,
-        "atr": 0.8278571428571452,
-        "time": 1796021999999
+        "price": 70.72,
+        "ema20": 71.04697522590932,
+        "ema50": 71.16004120072823,
+        "rsi": 45.51,
+        "volume_ratio": 0.76,
+        "atr": 0.7257142857142875,
+        "time": 1796072399999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 71.197143,
-      "hypothetical_target": 72.675714
+      "hypothetical_stop": 70.128571,
+      "hypothetical_target": 71.902857
     }
   ],
   "headlines": [
-    "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-    "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-    "Prediction market court moves will take some time: State of Crypto ",
-    "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption"
+    "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+    "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+    "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+    "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+    "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool"
   ],
   "ai": null,
   "paper_positions": {},
   "paper_events": [],
   "last_seen": {
-    "BTCUSDT": 1796024699999,
-    "ETHUSDT": 1796024699999,
-    "SOLUSDT": 1796024699999
+    "BTCUSDT": 1796072399999,
+    "ETHUSDT": 1796072399999,
+    "SOLUSDT": 1796072399999
   },
   "history": [
     {
@@ -114,7 +114,7 @@
     "closed": 1,
     "wins": 0
   },
-  "last_daily": "2026-11-28",
+  "last_daily": "2026-11-30",
   "ai_calls": 2,
   "ai_usage": {
     "input_tokens": 755,
