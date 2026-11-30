@@ -1,93 +1,93 @@
 {
-  "updated": "2026-11-29T23:57:38.967856+00:00",
+  "updated": "2026-11-30T07:54:51.596011+00:00",
   "rows": [
     {
       "symbol": "BTCUSDT",
       "short": {
-        "price": 59915.74,
-        "ema20": 59714.047632745765,
-        "ema50": 59722.860140364464,
-        "rsi": 52.99,
-        "volume_ratio": 2.12,
-        "atr": 326.91785714285805,
-        "time": 1795995899999
+        "price": 59644.62,
+        "ema20": 60082.62118989622,
+        "ema50": 60028.08525686159,
+        "rsi": 33.29,
+        "volume_ratio": 2.6,
+        "atr": 172.91214285714366,
+        "time": 1796024699999
       },
       "long": {
-        "price": 59400.0,
-        "ema20": 59689.00253898103,
-        "ema50": 59688.96481578994,
-        "rsi": 45.88,
-        "volume_ratio": 2.3,
-        "atr": 568.8914285714288,
-        "time": 1795993199999
+        "price": 60078.31,
+        "ema20": 59966.94928327037,
+        "ema50": 59822.68338580275,
+        "rsi": 53.03,
+        "volume_ratio": 0.35,
+        "atr": 598.5792857142868,
+        "time": 1796021999999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 59261.904286,
-      "hypothetical_target": 61223.411429
+      "hypothetical_stop": 59298.795714,
+      "hypothetical_target": 60336.268571
     },
     {
       "symbol": "ETHUSDT",
       "short": {
-        "price": 1653.75,
-        "ema20": 1648.2596801430334,
-        "ema50": 1650.298617105395,
-        "rsi": 52.58,
-        "volume_ratio": 3.62,
-        "atr": 10.367142857142815,
-        "time": 1795995899999
+        "price": 1664.02,
+        "ema20": 1670.3998997359588,
+        "ema50": 1664.5216171850996,
+        "rsi": 43.84,
+        "volume_ratio": 1.14,
+        "atr": 6.165714285714281,
+        "time": 1796024699999
       },
       "long": {
-        "price": 1639.49,
-        "ema20": 1651.1861167362913,
-        "ema50": 1655.4551841387936,
-        "rsi": 43.67,
-        "volume_ratio": 0.96,
-        "atr": 17.45500000000001,
-        "time": 1795993199999
+        "price": 1673.45,
+        "ema20": 1661.468432828188,
+        "ema50": 1658.9994219535058,
+        "rsi": 57.55,
+        "volume_ratio": 0.49,
+        "atr": 18.725714285714275,
+        "time": 1796021999999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 1633.015714,
-      "hypothetical_target": 1695.218571
+      "hypothetical_stop": 1651.688571,
+      "hypothetical_target": 1688.682857
     },
     {
       "symbol": "SOLUSDT",
       "short": {
-        "price": 71.25,
-        "ema20": 71.0933191822032,
-        "ema50": 71.24145689943867,
-        "rsi": 50.63,
-        "volume_ratio": 3.01,
-        "atr": 0.4842857142857164,
-        "time": 1795995899999
+        "price": 71.69,
+        "ema20": 71.84465046431332,
+        "ema50": 71.64733450562726,
+        "rsi": 47.12,
+        "volume_ratio": 1.24,
+        "atr": 0.24642857142857164,
+        "time": 1796024699999
       },
       "long": {
-        "price": 70.52,
-        "ema20": 71.23014202569638,
-        "ema50": 71.08787482400858,
-        "rsi": 43.23,
-        "volume_ratio": 0.53,
-        "atr": 0.8035714285714286,
-        "time": 1795993199999
+        "price": 72.05,
+        "ema20": 71.53575771763396,
+        "ema50": 71.25944863595117,
+        "rsi": 57.36,
+        "volume_ratio": 0.39,
+        "atr": 0.8278571428571452,
+        "time": 1796021999999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 70.281429,
-      "hypothetical_target": 73.187143
+      "hypothetical_stop": 71.197143,
+      "hypothetical_target": 72.675714
     }
   ],
   "headlines": [
+    "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+    "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
     "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
     "Prediction market court moves will take some time: State of Crypto ",
-    "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-    "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization"
+    "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption"
   ],
   "ai": null,
   "paper_positions": {},
   "paper_events": [],
   "last_seen": {
-    "BTCUSDT": 1795995899999,
-    "ETHUSDT": 1795995899999,
-    "SOLUSDT": 1795995899999
+    "BTCUSDT": 1796024699999,
+    "ETHUSDT": 1796024699999,
+    "SOLUSDT": 1796024699999
   },
   "history": [
     {
