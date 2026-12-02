@@ -1,108 +1,103 @@
 {
-  "updated": "2026-12-01T09:58:12.332875+00:00",
+  "updated": "2026-12-02T07:50:27.166642+00:00",
   "rows": [
     {
       "symbol": "BTCUSDT",
       "short": {
-        "price": 61175.01,
-        "ema20": 60657.024078576556,
-        "ema50": 60205.43421629749,
-        "rsi": 75.36,
-        "volume_ratio": 1.4,
-        "atr": 226.51071428571336,
-        "time": 1796118299999
+        "price": 60007.54,
+        "ema20": 59940.67217208993,
+        "ema50": 60062.78238087621,
+        "rsi": 51.95,
+        "volume_ratio": 0.77,
+        "atr": 185.1707142857153,
+        "time": 1796197499999
       },
       "long": {
-        "price": 60901.61,
-        "ema20": 59928.391496946104,
-        "ema50": 59753.886655913906,
-        "rsi": 66.94,
-        "volume_ratio": 0.89,
-        "atr": 494.1435714285705,
-        "time": 1796115599999
+        "price": 59891.86,
+        "ema20": 60144.230449002935,
+        "ema50": 60088.32221688741,
+        "rsi": 44.94,
+        "volume_ratio": 0.66,
+        "atr": 410.5407142857148,
+        "time": 1796194799999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 60721.988571,
-      "hypothetical_target": 62081.052857
+      "hypothetical_stop": 59637.198571,
+      "hypothetical_target": 60748.222857
     },
     {
       "symbol": "ETHUSDT",
       "short": {
-        "price": 1708.54,
-        "ema20": 1699.2509725738064,
-        "ema50": 1685.9805219897655,
-        "rsi": 66.18,
-        "volume_ratio": 0.65,
-        "atr": 8.207142857142864,
-        "time": 1796118299999
+        "price": 1671.13,
+        "ema20": 1669.0894027198647,
+        "ema50": 1672.7857176874863,
+        "rsi": 52.33,
+        "volume_ratio": 0.8,
+        "atr": 5.172857142857148,
+        "time": 1796197499999
       },
       "long": {
-        "price": 1702.99,
-        "ema20": 1675.8555752828775,
-        "ema50": 1665.7378138536926,
-        "rsi": 65.56,
-        "volume_ratio": 0.85,
-        "atr": 16.53928571428571,
-        "time": 1796115599999
+        "price": 1668.35,
+        "ema20": 1675.7903890271573,
+        "ema50": 1674.4476223342829,
+        "rsi": 44.45,
+        "volume_ratio": 0.57,
+        "atr": 12.295714285714293,
+        "time": 1796194799999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 1692.125714,
-      "hypothetical_target": 1741.368571
+      "hypothetical_stop": 1660.784286,
+      "hypothetical_target": 1691.821429
     },
     {
       "symbol": "SOLUSDT",
       "short": {
-        "price": 73.64,
-        "ema20": 73.27092963471716,
-        "ema50": 72.8552503437763,
-        "rsi": 64.59,
-        "volume_ratio": 2.13,
-        "atr": 0.28857142857143003,
-        "time": 1796118299999
+        "price": 72.64,
+        "ema20": 72.5256053667739,
+        "ema50": 72.70349335897428,
+        "rsi": 52.8,
+        "volume_ratio": 0.89,
+        "atr": 0.22999999999999687,
+        "time": 1796197499999
       },
       "long": {
-        "price": 73.32,
-        "ema20": 72.4448754012459,
-        "ema50": 71.85897115033285,
-        "rsi": 61.62,
-        "volume_ratio": 0.56,
-        "atr": 0.7000000000000008,
-        "time": 1796115599999
+        "price": 72.45,
+        "ema20": 72.7747351491241,
+        "ema50": 72.5303135540859,
+        "rsi": 45.66,
+        "volume_ratio": 0.65,
+        "atr": 0.5749999999999987,
+        "time": 1796194799999
       },
-      "technical": "WATCH",
-      "hypothetical_stop": 73.062857,
-      "hypothetical_target": 74.794286
+      "technical": "WAIT",
+      "hypothetical_stop": 72.18,
+      "hypothetical_target": 73.56
     }
   ],
   "headlines": [
-    "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-    "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-    "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
-    "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-    "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences"
+    "Kalshi to stop taking sports bets from New Yorkers under 21",
+    "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+    "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+    "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+    "Ripple and XRP Ledger validators pause lending launch after last-minute checks"
   ],
-  "ai": null,
-  "paper_positions": {
-    "SOLUSDT": {
-      "entry": 73.64,
-      "stop": 73.062857,
-      "target": 74.794286,
-      "time": 1796118299999,
-      "review_price": 73.64
-    }
-  },
+  "ai": "### SOLUSDT — ניתוח טכני למסחר מדומה בלבד\n\n**הסיווג שסופק הוא `WAIT` (המתנה).** המדדים בשני הטווחים מעורבים ואינם מצביעים על כיוון ברור.\n\n- **בטווח הקצר:** המחיר (72.64) מעל EMA20 ‏(72.53) אך מתחת ל־EMA50 ‏(72.70). ה־RSI הוא 52.8, מעט מעל 50. יחס הנפח הוא 0.89 וה־ATR הוא 0.23.\n- **בטווח הארוך:** המחיר (72.45) מתחת לשני הממוצעים: EMA20 ‏(72.77) ו־EMA50 ‏(72.53), אף שהממוצע הקצר עדיין גבוה מהארוך. ה־RSI הוא 45.66, מתחת ל־50. יחס הנפח הוא 0.65 וה־ATR הוא 0.575.\n\nיחסי הנפח נמוכים מ־1 בשני הטווחים, אך לא סופקה הגדרה לבסיס ההשוואה. המדידות גם אינן מאותה נקודת זמן. ה־ATR מתאר את גודל התנודות, לא את כיוונן.\n\n**רמות היפותטיות ביומן:** סטופ 72.18 ויעד 73.56. בנפרד, נרשמה יציאה מדומה (`PAPER_EXIT`) שסומנה כ־`stop`, במחיר 72.64 לאחר כניסה ב־73.64, עם תוצאה נטו מדווחת של ‎−1.555%. מחיר היציאה שונה מרמת הסטופ ההיפותטית, ולא ניתן לקבוע מהנתונים אם אותה רמה חלה על העסקה או כיצד חושבה התוצאה נטו.\n\n### תרגום הכותרות שסופקו\n\nהכותרות מתורגמות כפי שנמסרו. הן לא אומתו ולא שימשו בסיס לניתוח הטכני.\n\n1. קלשי תפסיק לקבל הימורי ספורט מתושבי ניו יורק שטרם מלאו להם 21.\n2. בינאנס המציאה צו בית משפט להאקרים מצפון קוריאה באמצעות 23,444 תשלומי ביטקוין זעירים.\n3. קרנות גידור סגרו את פוזיציות השורט שלהן על ביטקוין, וזה לא בהכרח איתות לעליות.\n4. ביטקוין נע בחדות סביב 60,000 דולר, בעוד שהבחינה המדוקדקת של אנבידיה מעכבת את ההתאוששות בתחום הבינה המלאכותית.\n5. ריפל ומאמתים ברשת XRP Ledger משהים את השקת שירות ההלוואות בעקבות בדיקות של הרגע האחרון.",
+  "paper_positions": {},
   "paper_events": [
     {
       "symbol": "SOLUSDT",
-      "event": "PAPER_ENTRY",
-      "price": 73.64,
-      "time": 1796118299999
+      "event": "PAPER_EXIT",
+      "reason": "stop",
+      "price": 72.64,
+      "entry": 73.64,
+      "time": 1796197499999,
+      "net_pct": -1.555
     }
   ],
   "last_seen": {
-    "BTCUSDT": 1796118299999,
-    "ETHUSDT": 1796118299999,
-    "SOLUSDT": 1796118299999
+    "BTCUSDT": 1796197499999,
+    "ETHUSDT": 1796197499999,
+    "SOLUSDT": 1796197499999
   },
   "history": [
     {
@@ -125,22 +120,30 @@
       "event": "PAPER_ENTRY",
       "price": 73.64,
       "time": 1796118299999
+    },
+    {
+      "symbol": "SOLUSDT",
+      "event": "PAPER_EXIT",
+      "reason": "stop",
+      "price": 72.64,
+      "entry": 73.64,
+      "time": 1796197499999,
+      "net_pct": -1.555
     }
   ],
   "history_started": "2026-11-26T02:56:41.887550+00:00",
   "performance": {
     "initial": 1000,
-    "realized": -0.889,
-    "balance": 999.111,
-    "closed": 1,
+    "realized": -2.444,
+    "balance": 997.556,
+    "closed": 2,
     "wins": 0
   },
   "last_daily": "2026-11-30",
-  "ai_calls": 3,
+  "ai_calls": 4,
   "ai_usage": {
-    "input_tokens": 755,
-    "output_tokens": 1270
+    "input_tokens": 1143,
+    "output_tokens": 1939
   },
-  "ai_status": "error",
-  "ai_error": "TimeoutError"
+  "ai_status": "ok"
 }
