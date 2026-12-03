@@ -1,103 +1,93 @@
 {
-  "updated": "2026-12-02T07:50:27.166642+00:00",
+  "updated": "2026-12-03T09:29:41.998417+00:00",
   "rows": [
     {
       "symbol": "BTCUSDT",
       "short": {
-        "price": 60007.54,
-        "ema20": 59940.67217208993,
-        "ema50": 60062.78238087621,
-        "rsi": 51.95,
-        "volume_ratio": 0.77,
-        "atr": 185.1707142857153,
-        "time": 1796197499999
+        "price": 55940.77,
+        "ema20": 56961.00020306162,
+        "ema50": 58014.595905427224,
+        "rsi": 24.06,
+        "volume_ratio": 1.52,
+        "atr": 555.5714285714281,
+        "time": 1796289299999
       },
       "long": {
-        "price": 59891.86,
-        "ema20": 60144.230449002935,
-        "ema50": 60088.32221688741,
-        "rsi": 44.94,
-        "volume_ratio": 0.66,
-        "atr": 410.5407142857148,
-        "time": 1796194799999
+        "price": 55902.53,
+        "ema20": 58470.024625036785,
+        "ema50": 59238.93115020142,
+        "rsi": 20.2,
+        "volume_ratio": 2.28,
+        "atr": 685.9985714285712,
+        "time": 1796288399999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 59637.198571,
-      "hypothetical_target": 60748.222857
+      "hypothetical_stop": 54829.627143,
+      "hypothetical_target": 58163.055714
     },
     {
       "symbol": "ETHUSDT",
       "short": {
-        "price": 1671.13,
-        "ema20": 1669.0894027198647,
-        "ema50": 1672.7857176874863,
-        "rsi": 52.33,
-        "volume_ratio": 0.8,
-        "atr": 5.172857142857148,
-        "time": 1796197499999
+        "price": 1570.57,
+        "ema20": 1597.4211875669837,
+        "ema50": 1625.6545572519378,
+        "rsi": 24.32,
+        "volume_ratio": 1.51,
+        "atr": 15.603571428571383,
+        "time": 1796289299999
       },
       "long": {
-        "price": 1668.35,
-        "ema20": 1675.7903890271573,
-        "ema50": 1674.4476223342829,
-        "rsi": 44.45,
-        "volume_ratio": 0.57,
-        "atr": 12.295714285714293,
-        "time": 1796194799999
+        "price": 1569.81,
+        "ema20": 1637.1548983007488,
+        "ema50": 1655.9293343298884,
+        "rsi": 25.48,
+        "volume_ratio": 1.33,
+        "atr": 21.404285714285688,
+        "time": 1796288399999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 1660.784286,
-      "hypothetical_target": 1691.821429
+      "hypothetical_stop": 1539.362857,
+      "hypothetical_target": 1632.984286
     },
     {
       "symbol": "SOLUSDT",
       "short": {
-        "price": 72.64,
-        "ema20": 72.5256053667739,
-        "ema50": 72.70349335897428,
-        "rsi": 52.8,
-        "volume_ratio": 0.89,
-        "atr": 0.22999999999999687,
-        "time": 1796197499999
+        "price": 66.91,
+        "ema20": 68.01914280643815,
+        "ema50": 69.52172781813603,
+        "rsi": 30.53,
+        "volume_ratio": 0.97,
+        "atr": 0.6935714285714302,
+        "time": 1796289299999
       },
       "long": {
-        "price": 72.45,
-        "ema20": 72.7747351491241,
-        "ema50": 72.5303135540859,
-        "rsi": 45.66,
-        "volume_ratio": 0.65,
-        "atr": 0.5749999999999987,
-        "time": 1796194799999
+        "price": 66.94,
+        "ema20": 70.2756749152912,
+        "ema50": 71.37844816211472,
+        "rsi": 20.31,
+        "volume_ratio": 1.21,
+        "atr": 0.9935714285714283,
+        "time": 1796288399999
       },
       "technical": "WAIT",
-      "hypothetical_stop": 72.18,
-      "hypothetical_target": 73.56
+      "hypothetical_stop": 65.522857,
+      "hypothetical_target": 69.684286
     }
   ],
   "headlines": [
-    "Kalshi to stop taking sports bets from New Yorkers under 21",
-    "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-    "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-    "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-    "Ripple and XRP Ledger validators pause lending launch after last-minute checks"
+    "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
+    "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+    "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+    "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+    "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan"
   ],
-  "ai": "### SOLUSDT — ניתוח טכני למסחר מדומה בלבד\n\n**הסיווג שסופק הוא `WAIT` (המתנה).** המדדים בשני הטווחים מעורבים ואינם מצביעים על כיוון ברור.\n\n- **בטווח הקצר:** המחיר (72.64) מעל EMA20 ‏(72.53) אך מתחת ל־EMA50 ‏(72.70). ה־RSI הוא 52.8, מעט מעל 50. יחס הנפח הוא 0.89 וה־ATR הוא 0.23.\n- **בטווח הארוך:** המחיר (72.45) מתחת לשני הממוצעים: EMA20 ‏(72.77) ו־EMA50 ‏(72.53), אף שהממוצע הקצר עדיין גבוה מהארוך. ה־RSI הוא 45.66, מתחת ל־50. יחס הנפח הוא 0.65 וה־ATR הוא 0.575.\n\nיחסי הנפח נמוכים מ־1 בשני הטווחים, אך לא סופקה הגדרה לבסיס ההשוואה. המדידות גם אינן מאותה נקודת זמן. ה־ATR מתאר את גודל התנודות, לא את כיוונן.\n\n**רמות היפותטיות ביומן:** סטופ 72.18 ויעד 73.56. בנפרד, נרשמה יציאה מדומה (`PAPER_EXIT`) שסומנה כ־`stop`, במחיר 72.64 לאחר כניסה ב־73.64, עם תוצאה נטו מדווחת של ‎−1.555%. מחיר היציאה שונה מרמת הסטופ ההיפותטית, ולא ניתן לקבוע מהנתונים אם אותה רמה חלה על העסקה או כיצד חושבה התוצאה נטו.\n\n### תרגום הכותרות שסופקו\n\nהכותרות מתורגמות כפי שנמסרו. הן לא אומתו ולא שימשו בסיס לניתוח הטכני.\n\n1. קלשי תפסיק לקבל הימורי ספורט מתושבי ניו יורק שטרם מלאו להם 21.\n2. בינאנס המציאה צו בית משפט להאקרים מצפון קוריאה באמצעות 23,444 תשלומי ביטקוין זעירים.\n3. קרנות גידור סגרו את פוזיציות השורט שלהן על ביטקוין, וזה לא בהכרח איתות לעליות.\n4. ביטקוין נע בחדות סביב 60,000 דולר, בעוד שהבחינה המדוקדקת של אנבידיה מעכבת את ההתאוששות בתחום הבינה המלאכותית.\n5. ריפל ומאמתים ברשת XRP Ledger משהים את השקת שירות ההלוואות בעקבות בדיקות של הרגע האחרון.",
+  "ai": null,
   "paper_positions": {},
-  "paper_events": [
-    {
-      "symbol": "SOLUSDT",
-      "event": "PAPER_EXIT",
-      "reason": "stop",
-      "price": 72.64,
-      "entry": 73.64,
-      "time": 1796197499999,
-      "net_pct": -1.555
-    }
-  ],
+  "paper_events": [],
   "last_seen": {
-    "BTCUSDT": 1796197499999,
-    "ETHUSDT": 1796197499999,
-    "SOLUSDT": 1796197499999
+    "BTCUSDT": 1796289299999,
+    "ETHUSDT": 1796289299999,
+    "SOLUSDT": 1796289299999
   },
   "history": [
     {
@@ -145,5 +135,5 @@
     "input_tokens": 1143,
     "output_tokens": 1939
   },
-  "ai_status": "ok"
+  "ai_status": "skipped"
 }
