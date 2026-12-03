@@ -16,12 +16,21 @@ def scan(s,i):
     r=100-100/(1+g/l) if l else (100 if g else 50)
     atr=sum(max(float(x[2])-float(x[3]),abs(float(x[2])-float(y[4])),abs(float(x[3])-float(y[4]))) for y,x in zip(a[-15:-1],a[-14:]))/14
     return dict(price=p[-1],ema20=ema(p,20),ema50=ema(p,50),rsi=round(r,2),volume_ratio=round(v[-1]/(sum(v[-21:-1])/20),2),atr=atr,time=a[-1][6])
+SYMBOLS = ['BTCUSDT','ETHUSDT','SOLUSDT','BNBUSDT','XRPUSDT','ADAUSDT','DOGEUSDT','LINKUSDT','AVAXUSDT','LTCUSDT']
+
+def evaluate(a,b,market):
+    checks = dict(short_trend=a['ema20']>a['ema50'], long_trend=b['ema20']>b['ema50'], momentum=50<a['rsi']<70, volume=a['volume_ratio']>1.2, volatility=0<a['atr']/a['price']<.03, market_trend=market)
+    return all(checks.values()), [k for k,v in checks.items() if not v]
+
 def main():
     rows=[]
-    for s in ['BTCUSDT','ETHUSDT','SOLUSDT']:
+    try:
+        btc=scan('BTCUSDT','1h'); market=btc['ema20']>btc['ema50']
+    except Exception: market=False
+    for s in SYMBOLS:
         try:
-            a,b=scan(s,'15m'),scan(s,'1h'); trend=a['ema20']>a['ema50'] and b['ema20']>b['ema50']; candidate=trend and 50<a['rsi']<70 and a['volume_ratio']>1.2 and a['atr']/a['price']<.03
-            rows.append(dict(symbol=s,short=a,long=b,technical='WATCH' if candidate else 'WAIT',hypothetical_stop=round(a['price']-2*a['atr'],6),hypothetical_target=round(a['price']+4*a['atr'],6)))
+            a,b=scan(s,'15m'),scan(s,'1h'); candidate,failed=evaluate(a,b,market)
+            rows.append(dict(symbol=s,short=a,long=b,failed_checks=failed,technical='WATCH' if candidate else 'WAIT',hypothetical_stop=round(a['price']-2*a['atr'],6),hypothetical_target=round(a['price']+4*a['atr'],6)))
         except Exception as e:rows.append(dict(symbol=s,error=type(e).__name__))
     # Persist hypothetical positions in the existing snapshot committed by the workflow.
     try:
@@ -39,13 +48,13 @@ def main():
             if a['time']<=pos['time']: continue
             if price<=pos['stop'] or price>=pos['target'] or a['ema20']<a['ema50']:
                 reason='stop' if price<=pos['stop'] else 'target' if price>=pos['target'] else 'trend'
-                events.append(dict(symbol=symbol,event='PAPER_EXIT',reason=reason,price=price,entry=pos['entry'],time=a['time'],net_pct=round(100*(price*(1-.001)/(pos['entry']*(1+.001))-1),3)))
+                events.append(dict(symbol=symbol,event='PAPER_EXIT',reason=reason,strategy=pos.get('strategy','legacy'),price=price,entry=pos['entry'],time=a['time'],net_pct=round(100*(price*(1-.001)/(pos['entry']*(1+.001))-1),3)))
                 del positions[symbol]
             elif abs(price/pos.get('review_price',pos['entry'])-1)>=.02:
                 row['technical']='REVIEW'; pos['review_price']=price
-        elif 1000+sum(e['net_pct'] for e in history if e['event']=='PAPER_EXIT')-100*len(positions)>=100 and row['technical']=='WATCH' and a['time']>previous.get('last_seen',{}).get(symbol,0):
-            positions[symbol]=dict(entry=price,stop=row['hypothetical_stop'],target=row['hypothetical_target'],time=a['time'],review_price=price)
-            events.append(dict(symbol=symbol,event='PAPER_ENTRY',price=price,time=a['time']))
+        elif len(positions)<3 and 1000+sum(e['net_pct'] for e in history if e['event']=='PAPER_EXIT')-100*len(positions)>=100 and row['technical']=='WATCH' and a['time']>previous.get('last_seen',{}).get(symbol,0):
+            positions[symbol]=dict(strategy='1.5',entry=price,stop=row['hypothetical_stop'],target=row['hypothetical_target'],time=a['time'],review_price=price)
+            events.append(dict(symbol=symbol,event='PAPER_ENTRY',price=price,time=a['time'],strategy='1.5',reason='all technical checks passed',indicators=a))
     last_seen=previous.get('last_seen',{})
     for row in rows:
         if 'short' in row: last_seen[row['symbol']]=row['short']['time']
@@ -54,7 +63,7 @@ def main():
         with urllib.request.urlopen('https://www.coindesk.com/arc/outboundfeeds/rss/',timeout=15) as r: tree=ET.fromstring(r.read())
         headlines=[x.text for x in tree.findall('.//item/title')[:5] if x.text]
     except Exception:pass
-    result=dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(),rows=rows,headlines=headlines,ai=None,paper_positions=positions,paper_events=events,last_seen=last_seen)
+    result=dict(strategy_version='1.5',market_trend=market,updated=datetime.datetime.now(datetime.timezone.utc).isoformat(),rows=rows,headlines=headlines,ai=None,paper_positions=positions,paper_events=events,last_seen=last_seen)
     history.extend(events)
     closed=[e for e in history if e['event']=='PAPER_EXIT']
     net=sum(e['net_pct'] for e in closed)
@@ -74,7 +83,7 @@ def main():
     with open('radar-live.json','w') as f:json.dump(result,f,ensure_ascii=False,indent=2)
     token=os.getenv('TELEGRAM_BOT_TOKEN'); chat=os.getenv('TELEGRAM_CHAT_ID')
     if token and chat:
-        msg='Radar — מסחר מדומה בלבד\n'+ '\n'.join(x['symbol']+': '+x.get('technical','DATA ERROR') for x in rows)+'\n'+ '\n'.join(str(e) for e in events)+'\n'+(result['ai'] or ('AI לא הופעל — אין מועמד טכני' if not candidates else 'AI לא זמין — בדוק הגדרות או יומן הרצה'))
+        msg='Radar — מסחר מדומה בלבד\n'+ '\n'.join(x['symbol']+': '+x.get('technical','DATA ERROR')+(' ['+','.join(x.get('failed_checks',[]))+']' if x.get('failed_checks') else '') for x in rows)+'\n'+ '\n'.join(str(e) for e in events)+'\n'+(result['ai'] or ('AI לא הופעל — אין מועמד טכני' if not candidates else 'AI לא זמין — בדוק הגדרות או יומן הרצה'))
         from zoneinfo import ZoneInfo
         local=datetime.datetime.now(ZoneInfo('Asia/Jerusalem'))
         daily=local.hour>=20 and result['last_daily']!=local.date().isoformat()
