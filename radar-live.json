@@ -1,207 +1,212 @@
 {
   "strategy_version": "1.5",
   "market_trend": false,
-  "updated": "2026-12-05T07:36:17.987148+00:00",
+  "updated": "2026-12-05T16:34:21.323653+00:00",
   "rows": [
     {
       "symbol": "BTCUSDT",
       "short": {
-        "price": 45118.56,
-        "ema20": 44794.48097035066,
-        "ema50": 45888.563999565726,
-        "rsi": 51.7,
-        "volume_ratio": 0.89,
-        "atr": 487.22357142857226,
-        "time": 1796455799999
+        "price": 42443.33,
+        "ema20": 42845.7118593397,
+        "ema50": 43826.19171308761,
+        "rsi": 43.54,
+        "volume_ratio": 0.48,
+        "atr": 781.2678571428567,
+        "time": 1796488199999
       },
       "long": {
-        "price": 44961.03,
-        "ema20": 47016.91511218196,
-        "ema50": 50457.81314381076,
-        "rsi": 30.37,
-        "volume_ratio": 0.57,
-        "atr": 1680.035714285715,
-        "time": 1796453999999
+        "price": 42266.05,
+        "ema20": 44729.44764390166,
+        "ema50": 48307.48212987842,
+        "rsi": 30.85,
+        "volume_ratio": 0.58,
+        "atr": 1405.4107142857142,
+        "time": 1796486399999
       },
       "failed_checks": [
         "short_trend",
         "long_trend",
+        "momentum",
         "volume",
         "market_trend"
       ],
       "technical": "WAIT",
-      "hypothetical_stop": 44144.112857,
-      "hypothetical_target": 47067.454286
+      "hypothetical_stop": 40880.794286,
+      "hypothetical_target": 45568.401429
     },
     {
       "symbol": "ETHUSDT",
       "short": {
-        "price": 1412.36,
-        "ema20": 1406.677600216578,
-        "ema50": 1435.9423117735184,
-        "rsi": 50.35,
-        "volume_ratio": 1.04,
-        "atr": 12.166428571428566,
-        "time": 1796455799999
+        "price": 1287.44,
+        "ema20": 1318.7506181332483,
+        "ema50": 1360.8157642715291,
+        "rsi": 35.38,
+        "volume_ratio": 0.8,
+        "atr": 23.285714285714302,
+        "time": 1796488199999
       },
       "long": {
-        "price": 1406.57,
-        "ema20": 1461.901094430647,
-        "ema50": 1528.1913606222613,
-        "rsi": 31.38,
-        "volume_ratio": 0.52,
-        "atr": 48.735,
-        "time": 1796453999999
+        "price": 1288.06,
+        "ema20": 1389.2783812371974,
+        "ema50": 1473.6015403810973,
+        "rsi": 25.24,
+        "volume_ratio": 0.93,
+        "atr": 41.8621428571429,
+        "time": 1796486399999
       },
       "failed_checks": [
         "short_trend",
         "long_trend",
+        "momentum",
         "volume",
         "market_trend"
       ],
       "technical": "WAIT",
-      "hypothetical_stop": 1388.027143,
-      "hypothetical_target": 1461.025714
+      "hypothetical_stop": 1240.868571,
+      "hypothetical_target": 1380.582857
     },
     {
       "symbol": "SOLUSDT",
       "short": {
-        "price": 57.97,
-        "ema20": 57.41484762915065,
-        "ema50": 58.65742414977974,
-        "rsi": 54.11,
-        "volume_ratio": 0.56,
-        "atr": 0.6107142857142865,
-        "time": 1796455799999
+        "price": 54.28,
+        "ema20": 55.24711450432142,
+        "ema50": 56.39950564121004,
+        "rsi": 39.09,
+        "volume_ratio": 1.3,
+        "atr": 0.8785714285714279,
+        "time": 1796488199999
       },
       "long": {
-        "price": 57.55,
-        "ema20": 59.992435444338476,
-        "ema50": 63.86144817358457,
-        "rsi": 32.65,
-        "volume_ratio": 0.44,
-        "atr": 2.3935714285714282,
-        "time": 1796453999999
+        "price": 54.17,
+        "ema20": 57.44492841443808,
+        "ema50": 61.464063472667085,
+        "rsi": 28.92,
+        "volume_ratio": 0.65,
+        "atr": 1.5850000000000004,
+        "time": 1796486399999
       },
       "failed_checks": [
         "short_trend",
         "long_trend",
-        "volume",
+        "momentum",
         "market_trend"
       ],
       "technical": "WAIT",
-      "hypothetical_stop": 56.748571,
-      "hypothetical_target": 60.412857
+      "hypothetical_stop": 52.522857,
+      "hypothetical_target": 57.794286
     },
     {
       "symbol": "BNBUSDT",
       "short": {
-        "price": 443.25,
-        "ema20": 438.0288059037947,
-        "ema50": 447.63362963544853,
-        "rsi": 55.71,
-        "volume_ratio": 0.46,
-        "atr": 4.154285714285704,
-        "time": 1796455799999
+        "price": 413.02,
+        "ema20": 420.9582705214021,
+        "ema50": 430.86652813699726,
+        "rsi": 36.93,
+        "volume_ratio": 0.79,
+        "atr": 6.535000000000001,
+        "time": 1796488199999
       },
       "long": {
-        "price": 440.65,
-        "ema20": 458.4679300136263,
-        "ema50": 489.5718730123078,
-        "rsi": 30.86,
-        "volume_ratio": 0.37,
-        "atr": 15.522142857142853,
-        "time": 1796453999999
+        "price": 413.55,
+        "ema20": 439.3202955844191,
+        "ema50": 470.9986936807481,
+        "rsi": 26.47,
+        "volume_ratio": 0.38,
+        "atr": 11.349999999999998,
+        "time": 1796486399999
       },
       "failed_checks": [
         "short_trend",
         "long_trend",
+        "momentum",
         "volume",
         "market_trend"
       ],
       "technical": "WAIT",
-      "hypothetical_stop": 434.941429,
-      "hypothetical_target": 459.867143
+      "hypothetical_stop": 399.95,
+      "hypothetical_target": 439.16
     },
     {
       "symbol": "XRPUSDT",
       "short": {
-        "price": 0.7493,
-        "ema20": 0.7382535524505625,
-        "ema50": 0.7476565664757915,
-        "rsi": 57.24,
-        "volume_ratio": 0.81,
-        "atr": 0.008285714285714276,
-        "time": 1796455799999
+        "price": 0.711,
+        "ema20": 0.7227802281407549,
+        "ema50": 0.7336710673403355,
+        "rsi": 38.76,
+        "volume_ratio": 0.54,
+        "atr": 0.010135714285714272,
+        "time": 1796488199999
       },
       "long": {
-        "price": 0.7426,
-        "ema20": 0.7618447651287057,
-        "ema50": 0.8125599693642833,
-        "rsi": 35.99,
-        "volume_ratio": 0.42,
-        "atr": 0.029135714285714282,
-        "time": 1796453999999
+        "price": 0.71,
+        "ema20": 0.743196072181767,
+        "ema50": 0.7885560779659984,
+        "rsi": 31.83,
+        "volume_ratio": 0.77,
+        "atr": 0.0205142857142857,
+        "time": 1796486399999
       },
       "failed_checks": [
         "short_trend",
         "long_trend",
+        "momentum",
         "volume",
         "market_trend"
       ],
       "technical": "WAIT",
-      "hypothetical_stop": 0.732729,
-      "hypothetical_target": 0.782443
+      "hypothetical_stop": 0.690729,
+      "hypothetical_target": 0.751543
     },
     {
       "symbol": "ADAUSDT",
       "short": {
-        "price": 0.1233,
-        "ema20": 0.12161734053239427,
-        "ema50": 0.12428686252170137,
-        "rsi": 55.69,
-        "volume_ratio": 0.58,
-        "atr": 0.0013214285714285737,
-        "time": 1796455799999
+        "price": 0.1168,
+        "ema20": 0.11817188040153756,
+        "ema50": 0.12022775265454691,
+        "rsi": 42.08,
+        "volume_ratio": 0.97,
+        "atr": 0.0018357142857142867,
+        "time": 1796488199999
       },
       "long": {
-        "price": 0.1216,
-        "ema20": 0.12695891751120866,
-        "ema50": 0.13376240749789342,
-        "rsi": 32.57,
-        "volume_ratio": 0.41,
-        "atr": 0.005014285714285714,
-        "time": 1796453999999
+        "price": 0.1165,
+        "ema20": 0.12221919148253407,
+        "ema50": 0.1294368400653107,
+        "rsi": 32.24,
+        "volume_ratio": 0.66,
+        "atr": 0.003500000000000001,
+        "time": 1796486399999
       },
       "failed_checks": [
         "short_trend",
         "long_trend",
+        "momentum",
         "volume",
         "market_trend"
       ],
       "technical": "WAIT",
-      "hypothetical_stop": 0.120657,
-      "hypothetical_target": 0.128586
+      "hypothetical_stop": 0.113129,
+      "hypothetical_target": 0.124143
     },
     {
       "symbol": "DOGEUSDT",
       "short": {
-        "price": 0.0466,
-        "ema20": 0.04640387192165448,
-        "ema50": 0.048099147392665666,
-        "rsi": 48.93,
-        "volume_ratio": 0.89,
-        "atr": 0.0004935714285714275,
-        "time": 1796455799999
+        "price": 0.04215,
+        "ema20": 0.043413888445989125,
+        "ema50": 0.04494532122102341,
+        "rsi": 34.13,
+        "volume_ratio": 0.65,
+        "atr": 0.0007614285714285711,
+        "time": 1796488199999
       },
       "long": {
-        "price": 0.04618,
-        "ema20": 0.049563115053431875,
-        "ema50": 0.05286757388187903,
-        "rsi": 26.11,
-        "volume_ratio": 0.55,
-        "atr": 0.0021000000000000003,
-        "time": 1796453999999
+        "price": 0.04229,
+        "ema20": 0.046276841827839504,
+        "ema50": 0.050265557804612365,
+        "rsi": 23.15,
+        "volume_ratio": 0.69,
+        "atr": 0.0013914285714285717,
+        "time": 1796486399999
       },
       "failed_checks": [
         "short_trend",
@@ -211,121 +216,124 @@
         "market_trend"
       ],
       "technical": "WAIT",
-      "hypothetical_stop": 0.045613,
-      "hypothetical_target": 0.048574
+      "hypothetical_stop": 0.040627,
+      "hypothetical_target": 0.045196
     },
     {
       "symbol": "LINKUSDT",
       "short": {
-        "price": 7.593,
-        "ema20": 7.508293320422653,
-        "ema50": 7.659970167944771,
-        "rsi": 55.2,
-        "volume_ratio": 0.35,
-        "atr": 0.06814285714285713,
-        "time": 1796455799999
+        "price": 6.961,
+        "ema20": 7.143656771445913,
+        "ema50": 7.334701886017323,
+        "rsi": 33.72,
+        "volume_ratio": 0.83,
+        "atr": 0.10742857142857133,
+        "time": 1796488199999
       },
       "long": {
-        "price": 7.522,
-        "ema20": 7.811278747636886,
-        "ema50": 8.206743674323699,
-        "rsi": 33.48,
-        "volume_ratio": 0.45,
-        "atr": 0.2723571428571429,
-        "time": 1796453999999
-      },
-      "failed_checks": [
-        "short_trend",
-        "long_trend",
-        "volume",
-        "market_trend"
-      ],
-      "technical": "WAIT",
-      "hypothetical_stop": 7.456714,
-      "hypothetical_target": 7.865571
-    },
-    {
-      "symbol": "AVAXUSDT",
-      "short": {
-        "price": 5.502,
-        "ema20": 5.4515599362234735,
-        "ema50": 5.551879160058338,
-        "rsi": 54.27,
-        "volume_ratio": 0.73,
-        "atr": 0.04707142857142843,
-        "time": 1796455799999
-      },
-      "long": {
-        "price": 5.461,
-        "ema20": 5.649803602107142,
-        "ema50": 5.9209459665810735,
-        "rsi": 34.53,
-        "volume_ratio": 0.5,
-        "atr": 0.20342857142857154,
-        "time": 1796453999999
-      },
-      "failed_checks": [
-        "short_trend",
-        "long_trend",
-        "volume",
-        "market_trend"
-      ],
-      "technical": "WAIT",
-      "hypothetical_stop": 5.407857,
-      "hypothetical_target": 5.690286
-    },
-    {
-      "symbol": "LTCUSDT",
-      "short": {
-        "price": 34.2,
-        "ema20": 34.220335708041176,
-        "ema50": 35.07060643666612,
-        "rsi": 47.16,
-        "volume_ratio": 1.24,
-        "atr": 0.3164285714285709,
-        "time": 1796455799999
-      },
-      "long": {
-        "price": 33.97,
-        "ema20": 35.89487967586861,
-        "ema50": 38.06453658052051,
-        "rsi": 22.62,
-        "volume_ratio": 0.62,
-        "atr": 1.2535714285714288,
-        "time": 1796453999999
+        "price": 6.966,
+        "ema20": 7.476082524650826,
+        "ema50": 7.9282682147300365,
+        "rsi": 26.73,
+        "volume_ratio": 0.64,
+        "atr": 0.20885714285714294,
+        "time": 1796486399999
       },
       "failed_checks": [
         "short_trend",
         "long_trend",
         "momentum",
+        "volume",
         "market_trend"
       ],
       "technical": "WAIT",
-      "hypothetical_stop": 33.567143,
-      "hypothetical_target": 35.465714
+      "hypothetical_stop": 6.746143,
+      "hypothetical_target": 7.390714
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "short": {
+        "price": 5.135,
+        "ema20": 5.237584079158985,
+        "ema50": 5.351453112682211,
+        "rsi": 37.07,
+        "volume_ratio": 0.74,
+        "atr": 0.07564285714285715,
+        "time": 1796488199999
+      },
+      "long": {
+        "price": 5.147,
+        "ema20": 5.437830350995714,
+        "ema50": 5.738660389842755,
+        "rsi": 30.1,
+        "volume_ratio": 0.7,
+        "atr": 0.15014285714285716,
+        "time": 1796486399999
+      },
+      "failed_checks": [
+        "short_trend",
+        "long_trend",
+        "momentum",
+        "volume",
+        "market_trend"
+      ],
+      "technical": "WAIT",
+      "hypothetical_stop": 4.983714,
+      "hypothetical_target": 5.437571
+    },
+    {
+      "symbol": "LTCUSDT",
+      "short": {
+        "price": 31.52,
+        "ema20": 32.24693644657091,
+        "ema50": 33.227596418593244,
+        "rsi": 34.89,
+        "volume_ratio": 0.54,
+        "atr": 0.521428571428571,
+        "time": 1796488199999
+      },
+      "long": {
+        "price": 31.43,
+        "ema20": 34.02101450463369,
+        "ema50": 36.50588905969149,
+        "rsi": 21.0,
+        "volume_ratio": 0.98,
+        "atr": 0.9228571428571427,
+        "time": 1796486399999
+      },
+      "failed_checks": [
+        "short_trend",
+        "long_trend",
+        "momentum",
+        "volume",
+        "market_trend"
+      ],
+      "technical": "WAIT",
+      "hypothetical_stop": 30.477143,
+      "hypothetical_target": 33.605714
     }
   ],
   "headlines": [
-    "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-    "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-    "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-    "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-    "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank"
+    "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+    "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+    "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+    "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+    "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed"
   ],
   "ai": null,
   "paper_positions": {},
   "paper_events": [],
   "last_seen": {
-    "BTCUSDT": 1796455799999,
-    "ETHUSDT": 1796455799999,
-    "SOLUSDT": 1796455799999,
-    "BNBUSDT": 1796455799999,
-    "XRPUSDT": 1796455799999,
-    "ADAUSDT": 1796455799999,
-    "DOGEUSDT": 1796455799999,
-    "LINKUSDT": 1796455799999,
-    "AVAXUSDT": 1796455799999,
-    "LTCUSDT": 1796455799999
+    "BTCUSDT": 1796488199999,
+    "ETHUSDT": 1796488199999,
+    "SOLUSDT": 1796488199999,
+    "BNBUSDT": 1796488199999,
+    "XRPUSDT": 1796488199999,
+    "ADAUSDT": 1796488199999,
+    "DOGEUSDT": 1796488199999,
+    "LINKUSDT": 1796488199999,
+    "AVAXUSDT": 1796488199999,
+    "LTCUSDT": 1796488199999
   },
   "history": [
     {
