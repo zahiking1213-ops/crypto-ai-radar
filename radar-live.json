@@ -1,7 +1,7 @@
 {
   "strategy_version": "2.0",
   "market_trend": true,
-  "updated": "2026-12-20T11:46:24.432000+00:00",
+  "updated": "2026-12-20T11:57:13.563000+00:00",
   "rows": [
     {
       "symbol": "BTCUSDT",
@@ -55,8 +55,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 46295.7314285714,
       "hypothetical_target": 47087.4571428571,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     },
     {
       "symbol": "ETHUSDT",
@@ -107,8 +107,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 1543.4528571429,
       "hypothetical_target": 1572.0642857143,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     },
     {
       "symbol": "SOLUSDT",
@@ -157,8 +157,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 59.5271428571,
       "hypothetical_target": 60.7357142857,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     },
     {
       "symbol": "BNBUSDT",
@@ -212,8 +212,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 449.4857142857,
       "hypothetical_target": 457.3285714286,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     },
     {
       "symbol": "XRPUSDT",
@@ -267,8 +267,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 0.7798142857,
       "hypothetical_target": 0.7932714286,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     },
     {
       "symbol": "ADAUSDT",
@@ -322,8 +322,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 0.1316142857,
       "hypothetical_target": 0.1339714286,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     },
     {
       "symbol": "DOGEUSDT",
@@ -372,8 +372,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 0.0496885714,
       "hypothetical_target": 0.0509828571,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     },
     {
       "symbol": "LINKUSDT",
@@ -425,8 +425,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 7.8767142857,
       "hypothetical_target": 8.0155714286,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     },
     {
       "symbol": "AVAXUSDT",
@@ -480,8 +480,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 6.0134285714,
       "hypothetical_target": 6.1081428571,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     },
     {
       "symbol": "LTCUSDT",
@@ -532,8 +532,8 @@
       "technical": "WAIT",
       "hypothetical_stop": 42.6628571429,
       "hypothetical_target": 43.4942857143,
-      "decision": "wait",
-      "control_decision": "wait"
+      "decision": "already_seen",
+      "control_decision": "already_seen"
     }
   ],
   "headlines": [
@@ -964,7 +964,7 @@
     "output_tokens": 12808
   },
   "ai_status": "skipped",
-  "first_v2_update": true,
+  "first_v2_update": false,
   "paper_pending": {},
   "cooldown_until": {},
   "balance_usdt": 996.015,
@@ -1000,7 +1000,7 @@
     "unrealized": 0.0
   },
   "late_scan": false,
-  "missed_intervals": 13,
+  "missed_intervals": 0,
   "equity": 996.015,
   "unrealized": 0.0,
   "data_errors": {},
@@ -1058,8 +1058,8 @@
     },
     "incomplete": false
   },
-  "last_successful_scan": "2026-12-20T11:46:24.432000+00:00",
-  "telegram_status": "ok",
+  "last_successful_scan": "2026-12-20T11:57:13.563000+00:00",
+  "telegram_status": "quiet",
   "news_at": 1797767180745,
   "last_notify": 1797767184480,
   "last_notify_bar": 1797767100000,
