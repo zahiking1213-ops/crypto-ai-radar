@@ -1,12 +1,13 @@
-
 name: Radar scan
 
 on:
   workflow_dispatch:
   schedule:
     - cron: '9,24,39,54 * * * *'
+
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: radar-scan
@@ -14,21 +15,127 @@ concurrency:
 
 jobs:
   scan:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
-      - run: python scanner.py
+
+      - name: Check existing ledger
+        run: |
+          git ls-files --error-unmatch -- radar-live.json
+          test -s radar-live.json
+          python - <<'PY'
+          import json
+          with open("radar-live.json", encoding="utf-8-sig") as f:
+              old = json.load(f)
+          if not isinstance(old.get("history"), list) or not isinstance(old.get("paper_positions"), dict):
+              raise SystemExit("Invalid ledger. Restore radar-live.json before running.")
+          PY
+
+      - name: Run paper scanner
+        id: radar
+        run: python scanner.py
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      - run: |
+
+      - name: Verify history and save snapshot
+        id: save
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          old = json.loads(subprocess.check_output(["git", "show", "HEAD:radar-live.json"]))
+          with open("radar-live.json", encoding="utf-8") as f:
+              new = json.load(f)
+          if new["history"][:len(old["history"])] != old["history"]:
+              raise SystemExit("Earlier trades changed. Push blocked.")
+          if new["as_of"] < old.get("as_of", 0) or new["updated"] == old.get("updated"):
+              raise SystemExit("Snapshot is stale or unchanged. Push blocked.")
+          PY
           git config user.name radar-bot
           git config user.email radar-bot@users.noreply.github.com
-          git add radar-live.json
-          git diff --cached --quiet || git commit -m 'Update radar snapshot'
-          git push
+          git add -- radar-live.json
+          git commit -m 'Update radar snapshot' -- radar-live.json
+          if ! git push origin "HEAD:$GITHUB_REF"; then
+            git fetch --no-tags --depth=1 origin "$GITHUB_REF"
+            if test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"; then
+              exit 0
+            fi
+            if ! git diff --quiet HEAD^ FETCH_HEAD -- radar-live.json scanner.py .github/workflows/radar.yml; then
+              echo "::error::Remote radar files changed. Refusing to overwrite them."
+              exit 1
+            fi
+            git rebase --onto FETCH_HEAD HEAD^
+            git push origin "HEAD:$GITHUB_REF"
+          fi
+
+      - name: Radar summary
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCAN: ${{ steps.radar.outcome }}
+          SAVE: ${{ steps.save.outcome }}
+        run: |
+          python - <<'PY'
+          import datetime as dt, json, os, urllib.parse, urllib.request
+          from collections import Counter
+          from zoneinfo import ZoneInfo
+
+          env = os.environ
+          lines = ["## Radar · מסחר מדומה", "",
+                   f"- הפעלה **{env['GITHUB_EVENT_NAME']}**",
+                   f"- סריקה **{env['SCAN']}** · שמירה ב־GitHub **{env['SAVE']}**"]
+          try:
+              since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
+              query = urllib.parse.urlencode(dict(event="schedule", per_page=100,
+                                                  created=">=" + since.strftime("%Y-%m-%dT%H:%M:%SZ")))
+              url = (env["GITHUB_API_URL"] + "/repos/" + env["GITHUB_REPOSITORY"]
+                     + "/actions/workflows/radar.yml/runs?" + query)
+              req = urllib.request.Request(url, headers={"Authorization": "Bearer " + env["GH_TOKEN"],
+                                                         "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req, timeout=10) as response:
+                  data = json.load(response)
+              runs = data["workflow_runs"]
+              counts = Counter(r.get("conclusion") or r["status"] for r in runs)
+              lines.append(f"- הרצות מתוזמנות שנוצרו ב־24 שעות **{data['total_count']}** · צפי 96 בתזמון רציף")
+              lines.append(f"- מצבים ב־{len(runs)} ההרצות האחרונות " +
+                           (", ".join(f"{k} {v}" for k, v in sorted(counts.items())) or "אין הרצות"))
+          except Exception:
+              lines.append("- ספירת ההרצות אינה זמינה כרגע")
+              print("::warning::Could not read scheduled run history.")
+          if env["SCAN"] == "success":
+              with open("radar-live.json", encoding="utf-8") as f:
+                  state = json.load(f)
+              candle = dt.datetime.fromtimestamp((state["as_of"]+1)/1000, ZoneInfo("Asia/Jerusalem"))
+              errors = state["data_errors"]
+              missing = state["missed_intervals"]
+              ok = sum("short" in r for r in state["rows"])
+              lines.extend([f"- סיום הנר בישראל **{candle:%d/%m/%Y %H:%M}**",
+                            f"- נרות שדולגו בין הסריקות **{missing}**",
+                            f"- נתונים תקינים **{ok}/{len(state['rows'])}**",
+                            f"- Telegram **{state['telegram_status']}** · AI **{state['ai_status']}**"])
+              if missing:
+                  print("::warning::Skipped 15-minute intervals: " + str(missing))
+              if errors:
+                  lines.append("- חסרים נתונים עבור " + ", ".join(sorted(errors)))
+                  print("::warning::Missing market data. Check the summary.")
+              if state["late_scan"]:
+                  lines.append("- סריקה מאוחרת. לא תוכננו כניסות חדשות.")
+                  print("::warning::Scan was late.")
+              if state["telegram_status"] in ("error", "not_configured", "not_sent"):
+                  print("::warning::Telegram was not available.")
+              if state["ai_status"] == "error":
+                  print("::warning::AI explanation failed.")
+          with open(env["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              print("\n".join(lines), file=f)
+          print("\n".join(lines))
+          PY
